@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #05091A;
+  --bg-card: #090F28;
+  --bg-card-hover: #0E1535;
+  --accent: #EAB308;
+  --accent-hover: #FACC15;
+  --accent-glow: rgba(234, 179, 8, 0.15);
+  --gold: #EAB308;
+  --gold-bright: #FDE047;
+  --gold-dark: #A16207;
+  --text-primary: #F8F6F0;
+  --text-secondary: #9CA3AF;
+  --text-tertiary: #4B5563;
+  --border: rgba(255, 255, 255, 0.06);
+  --border-hover: rgba(234, 179, 8, 0.25);
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--accent);
+  color: #05091A;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
